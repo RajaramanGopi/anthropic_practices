@@ -1,0 +1,18 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "Marathon training - high carbohydrate intake with meals timed around 2-hour morning run",
+      "restrictions": "Vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers full day with breakfast, lunch, dinner, and snacks",
+      "Includes high carbohydrate content appropriate for marathon training (55-65% of calories)",
+      "All foods are vegetarian with no meat, poultry, or fish",
+      "Pre-run and post-run nutrition timing is specified around the training session"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a professional endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions, with dietary restrictions (vegetarian)"
+  }
+]

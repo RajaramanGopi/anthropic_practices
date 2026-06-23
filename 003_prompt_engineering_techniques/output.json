@@ -1,0 +1,72 @@
+[
+  {
+    "output": "```json\n[\n  \"memory consolidation\",\n  \"hippocampus\",\n  \"prefrontal cortex\",\n  \"short-term memory\",\n  \"long-term memory\",\n  \"synaptic plasticity\",\n  \"CREB phosphorylation\",\n  \"BDNF signaling\",\n  \"gene expression\",\n  \"stress hormones\",\n  \"cortisol\",\n  \"memory formation\",\n  \"glucocorticoid receptor\",\n  \"emotional processing\",\n  \"declarative memory encoding\",\n  \"neuroimaging\",\n  \"amygdala reactivity\",\n  \"anxiety disorders\",\n  \"fear conditioning\",\n  \"cognitive neuroscience\",\n  \"neural mechanisms\",\n  \"molecular cascades\",\n  \"individual differences\",\n  \"neurobiological variation\",\n  \"psychological outcomes\"\n]\n```",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "Recent advances in cognitive neuroscience have illuminated the neural mechanisms underlying memory consolidation, a process by which the hippocampus interacts with prefrontal cortex to transfer short-term memories into long-term storage. This synaptic plasticity involves molecular cascades including CREB phosphorylation and BDNF signaling, which regulate gene expression in neurons. Simultaneously, behavioral studies demonstrate that stress hormones such as cortisol modulate memory formation through glucocorticoid receptor activation, affecting both emotional processing and declarative memory encoding. Furthermore, neuroimaging evidence reveals that individual differences in amygdala reactivity correlate with susceptibility to anxiety disorders, suggesting that underlying neurobiological variation in fear conditioning pathways influences psychological outcomes."
+      },
+      "solution_criteria": [
+        "Extracts all distinct topics from psychology, neuroscience, and biology domains without significant omissions",
+        "Differentiates between overlapping but distinct topics (e.g., memory consolidation vs. synaptic plasticity vs. stress hormone effects)",
+        "Presents topics as a JSON array of strings in clear, concise format"
+      ],
+      "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a multi-disciplinary passage containing overlapping topics from psychology, neuroscience, and biology to verify accurate topic extraction and differentiation"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings containing topics from the passage with no extra commentary. It also satisfies the secondary criteria by extracting distinct topics across multiple domains and differentiating between overlapping concepts. The extraction is thorough and well-organized. The minor weaknesses regarding granularity and slight redundancy do not significantly detract from the overall quality, as the solution still captures the essential topics and maintains clarity. The level of detail in the extraction (including specific molecular mechanisms) could be viewed as either comprehensive or overly granular depending on interpretation, but given the scholarly nature of the source material, this level of specificity is reasonable."
+  },
+  {
+    "output": "```json\n[\"glacier mass loss\", \"Himalayan glaciers\", \"Antarctic ice sheets\", \"glacier retreat\", \"sea level rise\", \"thermal expansion\", \"ocean warming\", \"meltwater discharge\", \"terrestrial ice masses\", \"atmospheric CO2 concentrations\", \"Holocene epoch\", \"paleoclimatic reconstructions\", \"interglacial periods\", \"climate change\", \"environmental change rates\"]\n```",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "Recent observational data reveal accelerating glacier mass loss across the Himalayas and Antarctic ice sheets, with retreat rates exceeding 500 meters per decade in key regions. Concurrent measurements demonstrate sea level rise of approximately 3.4 millimeters annually, driven primarily by thermal expansion of warming ocean waters and meltwater discharge from terrestrial ice masses. These phenomena correlate strongly with atmospheric CO2 concentrations exceeding 420 ppm, representing conditions unprecedented in the Holocene epoch. Paleoclimatic reconstructions indicate similar patterns of rapid environmental change occurred during previous interglacial periods, though the current rate of change significantly outpaces historical precedent."
+      },
+      "solution_criteria": [
+        "Identifies 'climate change' as a primary implicit topic despite no explicit mention of the term",
+        "Recognizes related implicit topics such as 'global warming' or 'anthropogenic environmental change'",
+        "Includes explicitly mentioned topics like 'glacier retreat', 'sea level rise', and 'atmospheric CO2'",
+        "Output is formatted as a JSON array of strings"
+      ],
+      "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage containing implicit topics that require inference rather than explicit mentions, such as extracting 'climate change' from a passage discussing glacial retreat and rising sea levels"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings containing topics from the article with no extra commentary. It successfully identifies the primary implicit topic 'climate change' and includes all major explicitly mentioned topics. However, it falls slightly short on the secondary criteria by not recognizing 'global warming' or 'anthropogenic environmental change' as related implicit topics that could reasonably be inferred from the passage's discussion of CO2-driven environmental change. The inclusion of geographic specifications as separate topics is a minor issue but doesn't violate requirements."
+  },
+  {
+    "output": "```json\n[\n  \"Quantitative Easing\",\n  \"Macroeconomic Stabilization\",\n  \"Vector Autoregression\",\n  \"Federal Reserve\",\n  \"Large-Scale Asset Purchases\",\n  \"Dynamic Stochastic General Equilibrium\",\n  \"Nominal Rigidities\",\n  \"Zero Lower Bound\",\n  \"Impulse Response Functions\",\n  \"Portfolio Balance Channel\",\n  \"Expectations Channel\",\n  \"Unconventional Monetary Policy\",\n  \"Long-term Treasury Yields\",\n  \"Mortgage Rates\",\n  \"GDP Growth Multipliers\",\n  \"Time-varying Parameter Estimation\",\n  \"Structural Breaks\",\n  \"Bayesian Estimation\",\n  \"New Keynesian Models\",\n  \"Monetary Policy Transmission Mechanisms\"\n]\n```",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "This study examines the efficacy of Quantitative Easing (QE) mechanisms on macroeconomic stabilization through Vector Autoregression (VAR) modeling of the Federal Reserve's Large-Scale Asset Purchases (LSAPs) from 2008-2015. Employing Dynamic Stochastic General Equilibrium (DSGE) frameworks with nominal rigidities and zero lower bound (ZLB) constraints, we analyze impulse response functions to isolate transmission channels via the portfolio balance channel and expectations channel. Our results indicate that unconventional monetary policy interventions generated statistically significant reductions in long-term Treasury yields and mortgage rates, with estimated multiplier effects of 1.2-1.8 on real GDP growth. The analysis incorporates time-varying parameter estimation to account for structural breaks during the crisis period, utilizing Bayesian estimation techniques with informative priors derived from calibrated New Keynesian models."
+      },
+      "solution_criteria": [
+        "Identifies primary research focus: quantitative easing and monetary policy effectiveness",
+        "Captures secondary topics: macroeconomic stabilization, asset purchases, and transmission mechanisms",
+        "Recognizes methodological approaches: VAR/DSGE modeling and econometric techniques",
+        "Extracted topics are presented as a JSON array of strings"
+      ],
+      "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a highly technical economics paper excerpt using domain-specific jargon and acronyms to ensure proper topic identification despite complex terminology"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings containing topics from the passage, with no extra commentary, and nothing else in the response. It successfully identifies the primary research focus on quantitative easing and monetary policy effectiveness, captures secondary topics related to macroeconomic stabilization and transmission mechanisms, and recognizes methodological approaches including VAR/DSGE modeling and Bayesian techniques. The extraction is comprehensive and well-organized. Minor issues exist with a couple of inferred topics that aren't explicitly stated as single phrases in the original text, but these are reasonable interpretations of the content and don't violate the stated criteria."
+  },
+  {
+    "output": "```json\n[\n  \"phenomenological reduction\",\n  \"Husserl\",\n  \"consciousness\",\n  \"transcendental philosophy\",\n  \"ontological assumptions\",\n  \"Heidegger\",\n  \"Being\",\n  \"practical engagement\",\n  \"historical situatedness\",\n  \"intentionality\",\n  \"temporality\",\n  \"temporal ekstases\",\n  \"transcendental ego\",\n  \"psychological naturalism\",\n  \"metaphysical idealism\"\n]\n```",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "The phenomenological reduction, as articulated by Husserl, represents a methodological bracketing of ontological assumptions to access the essential structures of consciousness itself. Yet this transcendental move remains contested: Heidegger's critique suggests that such bracketing may obscure rather than illuminate the fundamental question of Being, particularly insofar as consciousness is always already embedded within a world of practical engagement and historical situatedness. Furthermore, the relationship between intentionality and temporality complicates the reduction's efficacy, as the temporal ekstases of human existence seem to exceed the bounds of any static phenomenological description, raising questions about whether the ego's transcendental status can be coherently maintained without collapsing into either psychological naturalism or metaphysical idealism."
+      },
+      "solution_criteria": [
+        "Identifies all major philosophical concepts and debates present in the passage, recognizing that topic boundaries overlap and interconnect",
+        "Distinguishes between primary topics (phenomenological reduction, intentionality, temporality) and secondary topics (ontology, consciousness, Being) appropriately",
+        "Captures the nuanced disagreements and tensions between thinkers as distinct topics where relevant"
+      ],
+      "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a humanities/philosophy passage containing abstract and nuanced topics where topic boundaries are less clear-cut and require careful interpretation"
+    },
+    "score": 7,
+    "reasoning": "The solution meets all three mandatory requirements: it is a valid JSON array of strings, contains only topic names without commentary, and includes nothing else. It performs well on secondary criteria by identifying most major and secondary philosophical concepts. However, it has minor deficiencies in comprehensiveness (missing 'bracketing' and the explicit Husserl-Heidegger debate as a topic) and includes one somewhat inferred topic ('transcendental philosophy'). The solution is strong but not exhaustive in capturing all extractable topics and the nuanced disagreements between thinkers."
+  }
+]

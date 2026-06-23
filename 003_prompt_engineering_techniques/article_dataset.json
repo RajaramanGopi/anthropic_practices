@@ -1,0 +1,52 @@
+[
+  {
+    "prompt_inputs": {
+      "content": "Recent advances in cognitive neuroscience have illuminated the neural mechanisms underlying memory consolidation, a process by which the hippocampus interacts with prefrontal cortex to transfer short-term memories into long-term storage. This synaptic plasticity involves molecular cascades including CREB phosphorylation and BDNF signaling, which regulate gene expression in neurons. Simultaneously, behavioral studies demonstrate that stress hormones such as cortisol modulate memory formation through glucocorticoid receptor activation, affecting both emotional processing and declarative memory encoding. Furthermore, neuroimaging evidence reveals that individual differences in amygdala reactivity correlate with susceptibility to anxiety disorders, suggesting that underlying neurobiological variation in fear conditioning pathways influences psychological outcomes."
+    },
+    "solution_criteria": [
+      "Extracts all distinct topics from psychology, neuroscience, and biology domains without significant omissions",
+      "Differentiates between overlapping but distinct topics (e.g., memory consolidation vs. synaptic plasticity vs. stress hormone effects)",
+      "Presents topics as a JSON array of strings in clear, concise format"
+    ],
+    "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a multi-disciplinary passage containing overlapping topics from psychology, neuroscience, and biology to verify accurate topic extraction and differentiation"
+  },
+  {
+    "prompt_inputs": {
+      "content": "Recent observational data reveal accelerating glacier mass loss across the Himalayas and Antarctic ice sheets, with retreat rates exceeding 500 meters per decade in key regions. Concurrent measurements demonstrate sea level rise of approximately 3.4 millimeters annually, driven primarily by thermal expansion of warming ocean waters and meltwater discharge from terrestrial ice masses. These phenomena correlate strongly with atmospheric CO2 concentrations exceeding 420 ppm, representing conditions unprecedented in the Holocene epoch. Paleoclimatic reconstructions indicate similar patterns of rapid environmental change occurred during previous interglacial periods, though the current rate of change significantly outpaces historical precedent."
+    },
+    "solution_criteria": [
+      "Identifies 'climate change' as a primary implicit topic despite no explicit mention of the term",
+      "Recognizes related implicit topics such as 'global warming' or 'anthropogenic environmental change'",
+      "Includes explicitly mentioned topics like 'glacier retreat', 'sea level rise', and 'atmospheric CO2'",
+      "Output is formatted as a JSON array of strings"
+    ],
+    "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a passage containing implicit topics that require inference rather than explicit mentions, such as extracting 'climate change' from a passage discussing glacial retreat and rising sea levels"
+  },
+  {
+    "prompt_inputs": {
+      "content": "This study examines the efficacy of Quantitative Easing (QE) mechanisms on macroeconomic stabilization through Vector Autoregression (VAR) modeling of the Federal Reserve's Large-Scale Asset Purchases (LSAPs) from 2008-2015. Employing Dynamic Stochastic General Equilibrium (DSGE) frameworks with nominal rigidities and zero lower bound (ZLB) constraints, we analyze impulse response functions to isolate transmission channels via the portfolio balance channel and expectations channel. Our results indicate that unconventional monetary policy interventions generated statistically significant reductions in long-term Treasury yields and mortgage rates, with estimated multiplier effects of 1.2-1.8 on real GDP growth. The analysis incorporates time-varying parameter estimation to account for structural breaks during the crisis period, utilizing Bayesian estimation techniques with informative priors derived from calibrated New Keynesian models."
+    },
+    "solution_criteria": [
+      "Identifies primary research focus: quantitative easing and monetary policy effectiveness",
+      "Captures secondary topics: macroeconomic stabilization, asset purchases, and transmission mechanisms",
+      "Recognizes methodological approaches: VAR/DSGE modeling and econometric techniques",
+      "Extracted topics are presented as a JSON array of strings"
+    ],
+    "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a highly technical economics paper excerpt using domain-specific jargon and acronyms to ensure proper topic identification despite complex terminology"
+  },
+  {
+    "prompt_inputs": {
+      "content": "The phenomenological reduction, as articulated by Husserl, represents a methodological bracketing of ontological assumptions to access the essential structures of consciousness itself. Yet this transcendental move remains contested: Heidegger's critique suggests that such bracketing may obscure rather than illuminate the fundamental question of Being, particularly insofar as consciousness is always already embedded within a world of practical engagement and historical situatedness. Furthermore, the relationship between intentionality and temporality complicates the reduction's efficacy, as the temporal ekstases of human existence seem to exceed the bounds of any static phenomenological description, raising questions about whether the ego's transcendental status can be coherently maintained without collapsing into either psychological naturalism or metaphysical idealism."
+    },
+    "solution_criteria": [
+      "Identifies all major philosophical concepts and debates present in the passage, recognizing that topic boundaries overlap and interconnect",
+      "Distinguishes between primary topics (phenomenological reduction, intentionality, temporality) and secondary topics (ontology, consciousness, Being) appropriately",
+      "Captures the nuanced disagreements and tensions between thinkers as distinct topics where relevant"
+    ],
+    "task_description": "Extract topic out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a humanities/philosophy passage containing abstract and nuanced topics where topic boundaries are less clear-cut and require careful interpretation"
+  }
+]
